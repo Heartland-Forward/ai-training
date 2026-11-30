@@ -28,433 +28,436 @@
     <link rel="stylesheet" href="../css/style.css">
     <link rel="icon" href="../images/branding/hf-logo.svg" type="image/svg+xml">
     <script src="../js/header.js"></script>
-    <script src="../js/motion.js"></script>
 </head>
 <body>
     <main>
         <header class="page-masthead">
             <div class="page-masthead-inner">
                 <div class="page-masthead-text">
-                    <span class="masthead-eyebrow">Tools and training</span>
-                    <h1>AI Resources</h1>
+                    <h1>AI resources</h1>
                     <p>Free and discounted AI tools for school staff, plus courses and lessons to go further.</p>
+                    <nav class="page-jump" aria-label="On this page">
+                        <ul>
+                        <li><a href="#tools-and-pricing">Tools and pricing</a></li>
+                        <li><a href="#get-access">How to get access</a></li>
+                        <li><a href="#keep-learning">Keep learning</a></li>
+                        <li><a href="#check-and-protect">Check and protect</a></li>
+                        </ul>
+                    </nav>
                     <p class="masthead-updated">Updated November 2026</p>
                 </div>
-                <span class="masthead-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg></span>
             </div>
         </header>
 
         <section class="summary-section">
-            <div class="page-with-toc">
-                <nav class="toc" data-toc="#resources-content" aria-label="On this page"></nav>
+            <div class="page-body">
                 <div class="container" id="resources-content">
 
-                    <div class="section-header toc-group" id="tools-and-pricing" data-toc-label="Tools and pricing">
-                        <h2>Tools and <b>pricing</b></h2>
-                        <p>Compare prices here. For who qualifies and how to sign up, see How to get access below.</p>
-                    </div>
-
-                    <div class="card-stack">
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="tools-content">
-                            <h3><b>Free</b> tools</h3>
-                            <span class="section-toggle-icon"></span>
+                    <section class="page-section">
+                        <div class="section-header" id="tools-and-pricing">
+                            <h2>Tools and <b>pricing</b></h2>
+                            <p>Compare prices here. For who qualifies and how to sign up, see How to get access below.</p>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="tools-content">
-                            <table>
-                                <colgroup>
-                                    <col style="width: 26%;">
-                                    <col style="width: 13%;">
-                                    <col style="width: 23%;">
-                                    <col style="width: 38%;">
-                                </colgroup>
-                                <thead>
-                                    <tr>
-                                        <th>Tool</th>
-                                        <th>Category</th>
-                                        <th>K-12 Price</th>
-                                        <th>Eligibility</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                            <!-- Free period: claude.com/solutions/teachers and support.claude.com "Claude for Teachers: your data and our terms" (free through July 30, 2028, extended November 13, 2026). Checked November 2026. -->
-                        <tr>
-                            <td data-label="Tool"><strong><a href="https://claude.ai/teachers" target="_blank" rel="noopener noreferrer">Claude for Teachers</a></strong></td>
-                            <td data-label="Category">LLM</td>
-                            <td data-label="K-12 Price">Free through July 30, 2028</td>
-                            <td data-label="Eligibility">US K-12 teachers, counselors, and other certificated staff</td>
-                        </tr>
-                            <!-- openai.com/index/chatgpt-for-teachers: "free for verified U.S. K-12 educators through June 2028". Checked November 2026. -->
-                        <tr>
-                            <td data-label="Tool"><strong><a href="https://chatgpt.com/k12-verification" target="_blank" rel="noopener noreferrer">ChatGPT for Teachers</a></strong></td>
-                            <td data-label="Category">LLM</td>
-                            <td data-label="K-12 Price">Free through June 2028</td>
-                            <td data-label="Eligibility">US K-12 teachers and staff</td>
-                        </tr>
-                            <!-- Microsoft Copilot in education page, checked November 2026. No sign-up: you sign in with a school account. -->
-                        <tr>
-                            <td data-label="Tool"><strong><a href="https://m365copilot.com" target="_blank" rel="noopener noreferrer">Microsoft 365 Copilot Chat</a></strong></td>
-                            <td data-label="Category">LLM</td>
-                            <td data-label="K-12 Price">Included with A1/A3/A5</td>
-                            <td data-label="Eligibility">Staff at schools with those Microsoft licenses</td>
-                        </tr>
-                            <!-- Google for Education Gemini page and Gemini app help, checked November 2026. No sign-up: you sign in with a school account. -->
-                        <tr>
-                            <td data-label="Tool"><strong><a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">Gemini for Education</a></strong></td>
-                            <td data-label="Category">LLM</td>
-                            <td data-label="K-12 Price">Included with school Google accounts</td>
-                            <td data-label="Eligibility">School Google accounts, 18+, unless the school turns it off</td>
-                        </tr>
-                            <!-- Sign-up link from canva.com/education ("Teachers - Get verified"). Roles: Canva "About Canva Education". Checked November 2026. -->
-                        <tr>
-                            <td data-label="Tool"><strong><a href="https://www.canva.com/edu-signup/" target="_blank" rel="noopener noreferrer">Canva for Education</a></strong></td>
-                            <td data-label="Category">Design</td>
-                            <td data-label="K-12 Price">Free</td>
-                            <td data-label="Eligibility">K-12 teachers, librarians, and curriculum specialists. Not counselors or advisors</td>
-                        </tr>
-                            <!-- Sign-up link from the "Sign up for free" button on khanmigo.ai. Eligibility: Khanmigo Teacher Tools terms. Checked November 2026. -->
-                        <tr>
-                            <td data-label="Tool"><strong><a href="https://www.khanacademy.org/khanmigo/teacher-tools" target="_blank" rel="noopener noreferrer">Khanmigo for Teachers</a></strong></td>
-                            <td data-label="Category">Tutoring</td>
-                            <td data-label="K-12 Price">Free</td>
-                            <td data-label="Eligibility">Adults who work for a school. No documents</td>
-                        </tr>
-                            <!-- Application link from "Join GitHub Education" on github.com/education/teachers (needs a GitHub sign-in). Checked November 2026. -->
-                        <tr>
-                            <td data-label="Tool"><strong><a href="https://github.com/settings/education/benefits" target="_blank" rel="noopener noreferrer">GitHub Copilot Pro</a></strong></td>
-                            <td data-label="Category">Coding</td>
-                            <td data-label="K-12 Price">Free</td>
-                            <td data-label="Eligibility">Educators at accredited schools. GitHub does not name K-12</td>
-                        </tr>
-                                </tbody>
-                            </table>
-                            <p class="text-small text-muted">Most advisors qualify for Claude, ChatGPT, and Khanmigo.
-                                Copilot Chat and Gemini depend on your school's accounts. Canva and GitHub are for
-                                teachers.</p>
-                        </div>
-                    </div>
-
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="discounted-content">
-                            <h3><b>Discounted</b> tools</h3>
-                            <span class="section-toggle-icon"></span>
-                        </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="discounted-content">
-                            <table>
-                                <colgroup>
-                                    <col style="width: 26%;">
-                                    <col style="width: 13%;">
-                                    <col style="width: 23%;">
-                                    <col style="width: 38%;">
-                                </colgroup>
-                                <thead>
-                                    <tr>
-                                        <th>Tool</th>
-                                        <th>Category</th>
-                                        <th>K-12 Price</th>
-                                        <th>Eligibility</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                            <!-- K-12 faculty verification link and terms from Grammarly support "Grammarly promo offers on SheerID", checked November 2026. -->
-                        <tr>
-                            <td data-label="Tool"><strong><a href="https://services.sheerid.com/verify/646a65e1b6459d31e91e4fed/" target="_blank" rel="noopener noreferrer">Grammarly Pro</a></strong></td>
-                            <td data-label="Category">Writing</td>
-                            <td data-label="K-12 Price">50% off the first billing period</td>
-                            <td data-label="Eligibility">K-12 faculty, verified by SheerID (up to 7 business days)</td>
-                        </tr>
-                            <!-- Otter.ai removed November 2026: Otter's own pages publish no
-                                 individual teacher or student discount, and third-party listings
-                                 disagree. Re-add only with an official source. -->
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                    </div>
-
-                    <div class="section-header toc-group" id="get-access" data-toc-label="How to get access">
-                        <h2>How to <b>get access</b></h2>
-                        <p>Who qualifies, the steps, and the fine print for each tool.</p>
-                    </div>
-                    <div class="card-stack">
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="claude-content">
-                            <h3><b>Claude</b> for Teachers<span class="card-hint">Free through July 2028 &middot; sign up yourself</span></h3>
-                            <span class="section-toggle-icon"></span>
-                        </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="claude-content">
-                            <!-- Sources, checked November 2026: claude.com/solutions/teachers; support.claude.com "Claude for Teachers: your data and our terms" (eligible roles, free through July 30, 2028, training off). The document step comes from the claude.ai/teachers verification flow as checked in July 2026; the signed-in flow was not re-checked. -->
-                            <p class="card-summary">Anthropic's free Claude plan for US K-12 educators, with higher limits than a free account.</p>
-                            <h4>Who qualifies</h4>
-                            <p>US K-12 teachers, instructional coaches, specialists, librarians, counselors, and other certificated staff. Students can't use it.</p>
-                            <h4>Steps</h4>
-                            <ol>
-                                <li>Sign in to Claude with your school email, or make a new account with it. A personal-email account won't work.</li>
-                                <li>Go to <a href="https://claude.ai/teachers" target="_blank" rel="noopener noreferrer">claude.ai/teachers</a> and click Get started.</li>
-                                <li>Accept the K-12 terms and pick your school.</li>
-                                <li>Verify your role. You may need to upload a school ID, contract, or pay stub, and review can take up to 3 days.</li>
-                            </ol>
-                            <h4>Good to know</h4>
-                            <ul>
-                                <li>Free through July 30, 2028.</li>
-                                <li>Anthropic doesn't train its models on your chats.</li>
-                                <li>Your school or district can also set it up for all staff at no cost.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="chatgpt-content">
-                            <h3><b>ChatGPT</b> for Teachers<span class="card-hint">Free through June 2028 &middot; sign up yourself</span></h3>
-                            <span class="section-toggle-icon"></span>
-                        </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="chatgpt-content">
-                            <!-- Sources, checked November 2026: openai.com/index/chatgpt-for-teachers (free through June 2028, SheerID, advance notice of changes); help.openai.com eligibility and verification articles. -->
-                            <p class="card-summary">OpenAI's free ChatGPT workspace for US K-12 educators.</p>
-                            <h4>Who qualifies</h4>
-                            <p>Teachers, staff, school leaders, and district administrators at an accredited US K-12 school or district.</p>
-                            <h4>Steps</h4>
-                            <ol>
-                                <li>Go to <a href="https://chatgpt.com/k12-verification" target="_blank" rel="noopener noreferrer">chatgpt.com/k12-verification</a> and sign in with your school email.</li>
-                                <li>Verify your role through SheerID, OpenAI's verification partner.</li>
-                                <li>Join or create your district's workspace, then set your role, subjects, and grades.</li>
-                            </ol>
-                            <h4>Good to know</h4>
-                            <ul>
-                                <li>Free through June 2028. OpenAI says it will give notice before any price change.</li>
-                                <li>It's a separate product from ChatGPT Plus and Pro.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="khanmigo-content">
-                            <h3><b>Khanmigo</b> for Teachers<span class="card-hint">Free teacher tools &middot; sign up yourself</span></h3>
-                            <span class="section-toggle-icon"></span>
-                        </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="khanmigo-content">
-                            <!-- Sources, checked November 2026: khanmigo.ai FAQ and pricing; Khanmigo Teacher Tools terms (last updated February 18, 2025); Khan Academy help "How do I sign up for Khanmigo?". -->
-                            <p class="card-summary">Khan Academy's free AI tools for lesson planning and class prep.</p>
-                            <h4>Who qualifies</h4>
-                            <p>Adults who work for a school as a teacher or other staff. You confirm this yourself when you accept the terms.</p>
-                            <h4>Steps</h4>
-                            <ol>
-                                <li>Go to <a href="https://www.khanacademy.org/khanmigo/teacher-tools" target="_blank" rel="noopener noreferrer">Khanmigo teacher tools</a> and click Sign up for free.</li>
-                                <li>Create or log in to a Khan Academy account with its language set to English.</li>
-                                <li>Fill in your details and accept the terms.</li>
-                            </ol>
-                            <h4>Good to know</h4>
-                            <ul>
-                                <li>Free, with no end date announced.</li>
-                                <li>Students can only get Khanmigo through a school or district plan.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="canva-content">
-                            <h3><b>Canva</b> Education<span class="card-hint">Free &middot; teaching roles only</span></h3>
-                            <span class="section-toggle-icon"></span>
-                        </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="canva-content">
-                            <!-- Sources, checked November 2026: Canva "About Canva Education" help article (roles, steps, US license rule); canva.com/education/eligibility-guidelines (48-hour review, re-verify every 3 years). -->
-                            <p class="card-summary">Free premium Canva for K-12 teaching staff.</p>
-                            <h4>Who qualifies</h4>
-                            <p>Certified K-12 teachers, school librarians, learning support staff, and curriculum specialists. Counselors and advisors aren't on Canva's list, so ask whether your school already has Canva for all staff.</p>
-                            <h4>Steps</h4>
-                            <ol>
-                                <li>Go to <a href="https://www.canva.com/edu-signup/" target="_blank" rel="noopener noreferrer">canva.com/edu-signup</a> and sign up with your school email, or your school's Google, Microsoft, or Clever account.</li>
-                                <li>Choose Teacher and enter your school details.</li>
-                                <li>If Canva doesn't recognize your school email, upload your teaching license. Canva reviews it within 48 hours.</li>
-                            </ol>
-                            <h4>Good to know</h4>
-                            <ul>
-                                <li>Free while you stay eligible.</li>
-                                <li>Canva asks you to re-verify every 3 years.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="copilot-content">
-                            <h3><b>Microsoft 365</b> Copilot Chat<span class="card-hint">Included with some school Microsoft accounts</span></h3>
-                            <span class="section-toggle-icon"></span>
-                        </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="copilot-content">
-                            <!-- Sources, checked November 2026: Microsoft "Copilot in education" page (A1/A3/A5, students 13+ when enabled, $18 add-on); Microsoft support on the enterprise data protection shield. -->
-                            <p class="card-summary">Microsoft's AI chat, included with some schools' Microsoft 365 accounts.</p>
-                            <h4>Who qualifies</h4>
-                            <p>Staff at schools with a Microsoft 365 A1, A3, or A5 license. Students 13 and up get it only if the school turns it on.</p>
-                            <h4>Steps</h4>
-                            <ol>
-                                <li>Go to <a href="https://m365copilot.com" target="_blank" rel="noopener noreferrer">m365copilot.com</a> and sign in with your school email.</li>
-                                <li>Look for the green shield at the top of the chat. It means you're in your school account.</li>
-                                <li>No sign-in or no shield? Your school may not have it turned on. Ask whoever set up your school email.</li>
-                            </ol>
-                            <h4>Good to know</h4>
-                            <ul>
-                                <li>Free with your school's license.</li>
-                                <li>The full Microsoft 365 Copilot, inside Word and Outlook, is a paid add-on for schools ($18 per user per month).</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="gemini-content">
-                            <h3><b>Gemini</b> for Education<span class="card-hint">Included with some school Google accounts</span></h3>
-                            <span class="section-toggle-icon"></span>
-                        </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="gemini-content">
-                            <!-- Sources, checked November 2026: Google for Education Gemini page; Gemini Apps help for Workspace for Education ("By default, the Gemini app is available to all users over age 18"). -->
-                            <p class="card-summary">Google's AI chat, included with Google Workspace for Education accounts.</p>
-                            <h4>Who qualifies</h4>
-                            <p>Users 18 and over on a school Google account, unless the school turns it off.</p>
-                            <h4>Steps</h4>
-                            <ol>
-                                <li>Go to <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">gemini.google.com</a> and sign in with your school email.</li>
-                                <li>Check that the account in the top-right corner is your school one.</li>
-                                <li>Won't open? Your school may have it turned off. Ask whoever set up your school email.</li>
-                            </ol>
-                            <h4>Good to know</h4>
-                            <ul>
-                                <li>Free with your school's Google account.</li>
-                                <li>Gemini in Google Classroom follows the same rule.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    </div>
-
-                    <div class="section-header toc-group" id="keep-learning" data-toc-label="Keep learning">
-                        <h2>Keep <b>learning</b></h2>
-                        <p>Free courses for you and lessons for your students.</p>
-                    </div>
-
-                    <div class="card-stack">
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="free-courses-content">
-                            <h3>Courses <b>for educators</b></h3>
-                            <span class="section-toggle-icon"></span>
-                        </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="free-courses-content">
-                            <!-- Opened November 2026. Anthropic: course page says "Created in partnership with
-                                 Teach For America"; lessons open without an account. Microsoft Learn FAQ: "Microsoft
-                                 Learn training is free". Common Sense: AI PD page lists it among "three free
-                                 professional development courses", "designed in partnership with OpenAI". Google:
-                                 "this no cost course is built for teachers". Alphabetical by title. -->
-                            <ul class="resource-grid">
-                                <li class="resource-card">
-                                    <h4><a href="https://academy.claude.com/courses/ai-fluency-for-k-12-educators" target="_blank" rel="noopener noreferrer">AI Fluency for pK&ndash;12 Educators</a></h4>
-                                    <p class="resource-source">Anthropic &middot; Teach For America &middot; Free</p>
-                                    <p>Ten lessons, about 3 hours, on working with any AI tool, with examples from K&ndash;12 classrooms.</p>
-                                </li>
-                                <li class="resource-card">
-                                    <h4><a href="https://learn.microsoft.com/en-us/training/paths/ai-education" target="_blank" rel="noopener noreferrer">AI for Educators Learning Path</a></h4>
-                                    <p class="resource-source">Microsoft &middot; Free</p>
-                                    <p>Four modules, about 4 hours, on using AI in teaching and school work.</p>
-                                </li>
-                                <li class="resource-card">
-                                    <h4><a href="https://www.commonsense.org/education/training/chatgpt-k12-foundations" target="_blank" rel="noopener noreferrer">ChatGPT Foundations for K&ndash;12 Educators</a></h4>
-                                    <p class="resource-source">Common Sense Education &middot; OpenAI &middot; Free</p>
-                                    <p>A self-paced course on how ChatGPT works, safe use, and writing prompts.</p>
-                                </li>
-                                <li class="resource-card">
-                                    <h4><a href="https://grow.google/ai-for-educators/" target="_blank" rel="noopener noreferrer">Generative AI for Educators</a></h4>
-                                    <p class="resource-source">Google &middot; Free</p>
-                                    <p>A hands-on course for teachers in any subject. You don't need any AI experience.</p>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="teaching-students-content">
-                            <h3>Lessons <b>for students</b></h3>
-                            <span class="section-toggle-icon"></span>
-                        </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="teaching-students-content">
-                            <!-- Opened November 2026. Anthropic: lessons open without an account. Code.org AI
-                                 Foundations: "100% free", grades 9-12, semester or school year. Day of AI curriculum:
-                                 "free, ready-to-teach", project course for grades 7-12. Alphabetical by title. -->
-                            <ul class="resource-grid">
-                                <li class="resource-card">
-                                    <h4><a href="https://academy.claude.com/courses/ai-fluency-for-students" target="_blank" rel="noopener noreferrer">AI Fluency for Students</a></h4>
-                                    <p class="resource-source">Anthropic &middot; Free</p>
-                                    <p>Five lessons on using AI for schoolwork and career planning.</p>
-                                </li>
-                                <li class="resource-card">
-                                    <h4><a href="https://code.org/en-US/curriculum/artificial-intelligence-foundations" target="_blank" rel="noopener noreferrer">AI Foundations</a></h4>
-                                    <p class="resource-source">Code.org &middot; Free</p>
-                                    <p>A high school course, grades 9&ndash;12, on how AI works. Runs for a semester or a full year.</p>
-                                </li>
-                                <li class="resource-card">
-                                    <h4><a href="https://dayofai.org/curriculum-resources" target="_blank" rel="noopener noreferrer">Day of AI Curriculum</a></h4>
-                                    <p class="resource-source">Day of AI &middot; Free</p>
-                                    <p>Ready-to-teach AI literacy lessons, including a project course for grades 7&ndash;12.</p>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    </div>
-
-                    <div class="section-header toc-group" id="check-and-protect" data-toc-label="Check and protect">
-                        <h2>Check and <b>protect</b></h2>
-                        <p>Where to confirm what AI tells you, and where to read up on student privacy.</p>
-                    </div>
-
-                    <div class="card-stack">
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="check-answers-content">
-                            <h3>Where to check <b>AI&#39;s answers</b></h3>
-                            <span class="section-toggle-icon"></span>
-                        </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="check-answers-content">
-                            <!-- studentaid.gov, bls.gov/ooh, teachai.org/toolkit, and studentprivacy.ed.gov opened
-                                 November 2026. CareerOneStop left out: its site showed a bot check. -->
-                            <div class="callout callout-tip">
-                                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
-                                <div class="callout-body">
-                                    <p>Treat any date, dollar amount, or deadline from AI as a draft until you find it
-                                        on the official site.</p>
-                                </div>
+    
+                        <div class="card-stack">
+                        <div class="metrics-section" id="tools">
+                            <div class="metrics-section-header">
+                                <h3><b>Free</b> tools</h3>
                             </div>
-                            <ul class="resource-grid">
-                                <li class="resource-card">
-                                    <h4><a href="https://studentaid.gov/" target="_blank" rel="noopener noreferrer">Federal Student Aid</a></h4>
-                                    <p class="resource-source">U.S. Department of Education &middot; Free</p>
-                                    <p>The official source for the FAFSA, deadlines, and federal aid amounts.</p>
-                                </li>
-                                <li class="resource-card">
-                                    <h4><a href="https://www.bls.gov/ooh/" target="_blank" rel="noopener noreferrer">Occupational Outlook Handbook</a></h4>
-                                    <p class="resource-source">U.S. Bureau of Labor Statistics &middot; Free</p>
-                                    <p>Pay, job outlook, and required education for hundreds of careers.</p>
-                                </li>
-                            </ul>
+                            <div class="metrics-section-content prose-section" id="tools-content">
+                                <table>
+                                    <colgroup>
+                                        <col style="width: 26%;">
+                                        <col style="width: 13%;">
+                                        <col style="width: 23%;">
+                                        <col style="width: 38%;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>Tool</th>
+                                            <th>Advisors?</th>
+                                            <th>K-12 price</th>
+                                            <th>Eligibility</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                <!-- Free period: claude.com/solutions/teachers and support.claude.com "Claude for Teachers: your data and our terms" (free through July 30, 2028, extended November 13, 2026). Checked November 2026. -->
+                            <tr>
+                                <td data-label="Tool"><strong>Claude for Teachers</strong><a class="steps-link" href="#claude">Sign-up steps</a></td>
+                                <td data-label="Advisors?"><span class="advisor-yes">Yes</span></td>
+                                <td data-label="K-12 price">Free through July 30, 2028</td>
+                                <td data-label="Eligibility">US K-12 teachers, counselors, and other certificated staff</td>
+                            </tr>
+                                <!-- openai.com/index/chatgpt-for-teachers: "free for verified U.S. K-12 educators through June 2028". Checked November 2026. -->
+                            <tr>
+                                <td data-label="Tool"><strong>ChatGPT for Teachers</strong><a class="steps-link" href="#chatgpt">Sign-up steps</a></td>
+                                <td data-label="Advisors?"><span class="advisor-yes">Yes</span></td>
+                                <td data-label="K-12 price">Free through June 2028</td>
+                                <td data-label="Eligibility">US K-12 teachers and staff</td>
+                            </tr>
+                                <!-- Sign-up link from the "Sign up for free" button on khanmigo.ai. Eligibility: Khanmigo Teacher Tools terms. Checked November 2026. -->
+                            <tr>
+                                <td data-label="Tool"><strong>Khanmigo for Teachers</strong><a class="steps-link" href="#khanmigo">Sign-up steps</a></td>
+                                <td data-label="Advisors?"><span class="advisor-yes">Yes</span></td>
+                                <td data-label="K-12 price">Free</td>
+                                <td data-label="Eligibility">Adults who work for a school. No documents</td>
+                            </tr>
+                                <!-- Microsoft Copilot in education page, checked November 2026. No sign-up: you sign in with a school account. -->
+                            <tr>
+                                <td data-label="Tool"><strong>Microsoft 365 Copilot Chat</strong><a class="steps-link" href="#copilot">How to check</a></td>
+                                <td data-label="Advisors?"><span class="advisor-depends">Depends on your school</span></td>
+                                <td data-label="K-12 price">Included with school Microsoft 365 licenses (A1, A3, A5)</td>
+                                <td data-label="Eligibility">Staff at schools with those Microsoft licenses</td>
+                            </tr>
+                                <!-- Google for Education Gemini page and Gemini app help, checked November 2026. No sign-up: you sign in with a school account. -->
+                            <tr>
+                                <td data-label="Tool"><strong>Gemini for Education</strong><a class="steps-link" href="#gemini">How to check</a></td>
+                                <td data-label="Advisors?"><span class="advisor-depends">Depends on your school</span></td>
+                                <td data-label="K-12 price">Included with school Google accounts</td>
+                                <td data-label="Eligibility">School Google accounts, 18+, unless the school turns it off</td>
+                            </tr>
+                                <!-- Sign-up link from canva.com/education ("Teachers - Get verified"). Roles: Canva "About Canva Education". Checked November 2026. -->
+                            <tr>
+                                <td data-label="Tool"><strong>Canva for Education</strong><a class="steps-link" href="#canva">How to check</a></td>
+                                <td data-label="Advisors?"><span class="advisor-depends">Through your school</span></td>
+                                <td data-label="K-12 price">Free</td>
+                                <td data-label="Eligibility">K-12 teachers, librarians, and curriculum specialists. Not counselors or advisors</td>
+                            </tr>
+                                <!-- Application link from "Join GitHub Education" on github.com/education/teachers (needs a GitHub sign-in). Checked November 2026. -->
+                            <tr>
+                                <td data-label="Tool"><strong>GitHub Copilot Pro</strong><a class="steps-link" href="https://github.com/settings/education/benefits" target="_blank" rel="noopener noreferrer">Sign up<span class="visually-hidden"> (opens in a new tab)</span></a></td>
+                                <td data-label="Advisors?"><span class="advisor-no">Teachers only</span></td>
+                                <td data-label="K-12 price">Free</td>
+                                <td data-label="Eligibility">Educators at accredited schools. GitHub does not name K-12</td>
+                            </tr>
+                                    </tbody>
+                                </table>
+                            </div>
                         </div>
-                    </div>
+    
+                        <div class="metrics-section" id="discounted">
+                            <div class="metrics-section-header">
+                                <h3><b>Discounted</b> tools</h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="discounted-content">
+                                <table>
+                                    <colgroup>
+                                        <col style="width: 26%;">
+                                        <col style="width: 13%;">
+                                        <col style="width: 23%;">
+                                        <col style="width: 38%;">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th>Tool</th>
+                                            <th>Advisors?</th>
+                                            <th>K-12 price</th>
+                                            <th>Eligibility</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                <!-- K-12 faculty verification link and terms from Grammarly support "Grammarly promo offers on SheerID", checked November 2026. -->
+                            <tr>
+                                <td data-label="Tool"><strong>Grammarly Pro</strong><a class="steps-link" href="https://services.sheerid.com/verify/646a65e1b6459d31e91e4fed/" target="_blank" rel="noopener noreferrer">Sign up<span class="visually-hidden"> (opens in a new tab)</span></a></td>
+                                <td data-label="Advisors?"><span class="advisor-unclear">Unclear: K-12 faculty</span></td>
+                                <td data-label="K-12 price">50% off the first billing period</td>
+                                <td data-label="Eligibility">K-12 faculty, verified by SheerID (up to 7 business days)</td>
+                            </tr>
+                                <!-- Otter.ai removed November 2026: Otter's own pages publish no
+                                     individual teacher or student discount, and third-party listings
+                                     disagree. Re-add only with an official source. -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        </div>
+                        <a class="next-link" href="#get-access">Next: How to get access<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    </section>
 
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="privacy-guidance-content">
-                            <h3>Privacy and <b>school AI guidance</b></h3>
-                            <span class="section-toggle-icon"></span>
+                    <section class="page-section">
+                        <div class="section-header" id="get-access">
+                            <h2>How to <b>get access</b></h2>
+                            <p>Who qualifies, the steps, and the fine print for each tool.</p>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="privacy-guidance-content">
-                            <ul class="resource-grid">
-                                <li class="resource-card">
-                                    <h4><a href="https://www.teachai.org/toolkit" target="_blank" rel="noopener noreferrer">AI Guidance for Schools Toolkit</a></h4>
-                                    <p class="resource-source">TeachAI &middot; Free</p>
-                                    <p>A toolkit for school leaders and teachers writing AI guidance.</p>
-                                </li>
-                                <li class="resource-card">
-                                    <h4><a href="https://studentprivacy.ed.gov/" target="_blank" rel="noopener noreferrer">Protecting Student Privacy</a></h4>
-                                    <p class="resource-source">U.S. Department of Education &middot; Free</p>
-                                    <p>FERPA guidance, training, and webinars for school staff.</p>
-                                </li>
-                            </ul>
+                        <div class="card-stack">
+                        <div class="metrics-section" id="claude">
+                            <div class="metrics-section-header">
+                                <h3><b>Claude</b> for Teachers</h3>
+                                <p class="card-meta-line">Free through July 30, 2028 &middot; sign up yourself</p>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="claude-content">
+                                <!-- Sources, checked November 2026: claude.com/solutions/teachers; support.claude.com "Claude for Teachers: your data and our terms" (eligible roles, free through July 30, 2028, training off). The document step comes from the claude.ai/teachers verification flow as checked in July 2026; the signed-in flow was not re-checked. -->
+                                <p class="card-summary">Anthropic's free Claude plan for US K-12 educators, with higher limits than a free account.</p>
+                                <h4>Who qualifies</h4>
+                                <p>US K-12 teachers, instructional coaches, specialists, librarians, counselors, and other certificated staff. Students can't use it.</p>
+                                <h4>Steps</h4>
+                                <ol>
+                                    <li>Sign in to Claude with your school email, or make a new account with it. A personal-email account won't work.</li>
+                                    <li>Go to <a href="https://claude.ai/teachers" target="_blank" rel="noopener noreferrer">claude.ai/teachers</a> and click Get started.</li>
+                                    <li>Accept the K-12 terms and pick your school.</li>
+                                    <li>Verify your role. You may need to upload a school ID, contract, or pay stub, and review can take up to 3 days.</li>
+                                </ol>
+                                <h4>Good to know</h4>
+                                <ul>
+                                    <li>Anthropic doesn't train its models on your chats.</li>
+                                    <li>Your school or district can also set it up for all staff at no cost.</li>
+                                </ul>
+                            </div>
                         </div>
-                    </div>
-                    </div>
+                        <div class="metrics-section" id="chatgpt">
+                            <div class="metrics-section-header">
+                                <h3><b>ChatGPT</b> for Teachers</h3>
+                                <p class="card-meta-line">Free through June 2028 &middot; sign up yourself</p>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="chatgpt-content">
+                                <!-- Sources, checked November 2026: openai.com/index/chatgpt-for-teachers (free through June 2028, SheerID, advance notice of changes); help.openai.com eligibility and verification articles. -->
+                                <p class="card-summary">OpenAI's free ChatGPT workspace for US K-12 educators.</p>
+                                <h4>Who qualifies</h4>
+                                <p>Teachers, staff, school leaders, and district administrators at an accredited US K-12 school or district.</p>
+                                <h4>Steps</h4>
+                                <ol>
+                                    <li>Go to <a href="https://chatgpt.com/k12-verification" target="_blank" rel="noopener noreferrer">chatgpt.com/k12-verification</a> and sign in with your school email.</li>
+                                    <li>Verify your role through SheerID, OpenAI's verification partner.</li>
+                                    <li>Join or create your district's workspace, then set your role, subjects, and grades.</li>
+                                </ol>
+                                <h4>Good to know</h4>
+                                <ul>
+                                    <li>OpenAI says it will give notice before any price change.</li>
+                                    <li>It's a separate product from ChatGPT Plus and Pro.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="metrics-section" id="khanmigo">
+                            <div class="metrics-section-header">
+                                <h3><b>Khanmigo</b> for Teachers</h3>
+                                <p class="card-meta-line">Free teacher tools &middot; sign up yourself</p>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="khanmigo-content">
+                                <!-- Sources, checked November 2026: khanmigo.ai FAQ and pricing; Khanmigo Teacher Tools terms (last updated February 18, 2025); Khan Academy help "How do I sign up for Khanmigo?". -->
+                                <p class="card-summary">Khan Academy's free AI tools for lesson planning and class prep.</p>
+                                <h4>Who qualifies</h4>
+                                <p>Adults who work for a school as a teacher or other staff. You confirm this yourself when you accept the terms.</p>
+                                <h4>Steps</h4>
+                                <ol>
+                                    <li>Go to <a href="https://www.khanacademy.org/khanmigo/teacher-tools" target="_blank" rel="noopener noreferrer">Khanmigo teacher tools</a> and click Sign up for free.</li>
+                                    <li>Create or log in to a Khan Academy account with its language set to English.</li>
+                                    <li>Fill in your details and accept the terms.</li>
+                                </ol>
+                                <h4>Good to know</h4>
+                                <ul>
+                                    <li>Free, with no end date announced.</li>
+                                    <li>Students can only get Khanmigo through a school or district plan.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="metrics-section" id="copilot">
+                            <div class="metrics-section-header">
+                                <h3><b>Microsoft 365</b> Copilot Chat</h3>
+                                <p class="card-meta-line">Included with some school Microsoft accounts</p>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="copilot-content">
+                                <!-- Sources, checked November 2026: Microsoft "Copilot in education" page (A1/A3/A5, students 13+ when enabled, $18 add-on); Microsoft support on the enterprise data protection shield. -->
+                                <p class="card-summary">Microsoft's AI chat, included with some schools' Microsoft 365 accounts.</p>
+                                <h4>Who qualifies</h4>
+                                <p>Staff at schools with a Microsoft 365 A1, A3, or A5 license. Students 13 and up get it only if the school turns it on.</p>
+                                <h4>Steps</h4>
+                                <ol>
+                                    <li>Go to <a href="https://m365copilot.com" target="_blank" rel="noopener noreferrer">m365copilot.com</a> and sign in with your school email.</li>
+                                    <li>Look for the green shield at the top of the chat. It means you're in your school account.</li>
+                                    <li>No sign-in or no shield? Your school may not have it turned on. Ask whoever set up your school email.</li>
+                                </ol>
+                                <h4>Good to know</h4>
+                                <ul>
+                                    <li>Free with your school's license.</li>
+                                    <li>The full Microsoft 365 Copilot, inside Word and Outlook, is a paid add-on for schools ($18 per user per month).</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="metrics-section" id="gemini">
+                            <div class="metrics-section-header">
+                                <h3><b>Gemini</b> for Education</h3>
+                                <p class="card-meta-line">Included with some school Google accounts</p>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="gemini-content">
+                                <!-- Sources, checked November 2026: Google for Education Gemini page; Gemini Apps help for Workspace for Education ("By default, the Gemini app is available to all users over age 18"). -->
+                                <p class="card-summary">Google's AI chat, included with Google Workspace for Education accounts.</p>
+                                <h4>Who qualifies</h4>
+                                <p>Users 18 and over on a school Google account, unless the school turns it off.</p>
+                                <h4>Steps</h4>
+                                <ol>
+                                    <li>Go to <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">gemini.google.com</a> and sign in with your school email.</li>
+                                    <li>Check that the account in the top-right corner is your school one.</li>
+                                    <li>Won't open? Your school may have it turned off. Ask whoever set up your school email.</li>
+                                </ol>
+                                <h4>Good to know</h4>
+                                <ul>
+                                    <li>Free with your school's Google account.</li>
+                                    <li>Gemini in Google Classroom follows the same rule.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="metrics-section" id="canva">
+                            <div class="metrics-section-header">
+                                <h3><b>Canva</b> for Education</h3>
+                                <p class="card-meta-line">Free for teaching roles &middot; advisors, check with your school</p>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="canva-content">
+                                <!-- Sources, checked November 2026: Canva "About Canva Education" help article (roles, steps, US license rule); canva.com/education/eligibility-guidelines (48-hour review, re-verify every 3 years). -->
+                                <p class="card-summary">Free premium Canva for K-12 teaching staff.</p>
+                                <h4>Who qualifies</h4>
+                                <p>Certified K-12 teachers, school librarians, learning support staff, and curriculum specialists. Counselors and advisors aren't on Canva's list, so ask whether your school already has Canva for all staff.</p>
+                                <h4>Steps</h4>
+                                <ol>
+                                    <li>Go to <a href="https://www.canva.com/edu-signup/" target="_blank" rel="noopener noreferrer">canva.com/edu-signup</a> and sign up with your school email, or your school's Google, Microsoft, or Clever account.</li>
+                                    <li>Choose Teacher and enter your school details.</li>
+                                    <li>If Canva doesn't recognize your school email, upload your teaching license. Canva reviews it within 48 hours.</li>
+                                </ol>
+                                <h4>Good to know</h4>
+                                <ul>
+                                    <li>Free while you stay eligible.</li>
+                                    <li>Canva asks you to re-verify every 3 years.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        </div>
+                        <a class="next-link" href="#keep-learning">Next: Keep learning<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    </section>
+
+                    <section class="page-section">
+                        <div class="section-header" id="keep-learning">
+                            <h2>Keep <b>learning</b></h2>
+                            <p>Free courses for you and lessons for your students.</p>
+                        </div>
+    
+                        <div class="card-stack">
+                        <div class="metrics-section" id="free-courses">
+                            <div class="metrics-section-header">
+                                <h3>Courses <b>for educators</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="free-courses-content">
+                                <!-- Opened November 2026. Anthropic: course page says "Created in partnership with
+                                     Teach For America"; lessons open without an account. Microsoft Learn FAQ: "Microsoft
+                                     Learn training is free". Common Sense: AI PD page lists it among "three free
+                                     professional development courses", "designed in partnership with OpenAI". Google:
+                                     "this no cost course is built for teachers". Alphabetical by title. -->
+                                <ul class="resource-grid">
+                                    <li class="resource-card">
+                                        <h4><a href="https://academy.claude.com/courses/ai-fluency-for-k-12-educators" target="_blank" rel="noopener noreferrer">AI Fluency for pK&ndash;12 Educators</a></h4>
+                                        <p class="resource-source">Anthropic &middot; Teach For America &middot; Free</p>
+                                        <p>Ten lessons, about 3 hours, on working with any AI tool, with examples from K&ndash;12 classrooms.</p>
+                                    </li>
+                                    <li class="resource-card">
+                                        <h4><a href="https://learn.microsoft.com/en-us/training/paths/ai-education" target="_blank" rel="noopener noreferrer">AI for Educators Learning Path</a></h4>
+                                        <p class="resource-source">Microsoft &middot; Free</p>
+                                        <p>Four modules, about 4 hours, on using AI in teaching and school work.</p>
+                                    </li>
+                                    <li class="resource-card">
+                                        <h4><a href="https://www.commonsense.org/education/training/chatgpt-k12-foundations" target="_blank" rel="noopener noreferrer">ChatGPT Foundations for K&ndash;12 Educators</a></h4>
+                                        <p class="resource-source">Common Sense Education &middot; OpenAI &middot; Free</p>
+                                        <p>A self-paced course on how ChatGPT works, safe use, and writing prompts.</p>
+                                    </li>
+                                    <li class="resource-card">
+                                        <h4><a href="https://grow.google/ai-for-educators/" target="_blank" rel="noopener noreferrer">Generative AI for Educators</a></h4>
+                                        <p class="resource-source">Google &middot; Free</p>
+                                        <p>A hands-on course for teachers in any subject. You don't need any AI experience.</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+    
+                        <div class="metrics-section" id="teaching-students">
+                            <div class="metrics-section-header">
+                                <h3>Lessons <b>for students</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="teaching-students-content">
+                                <!-- Opened November 2026. Anthropic: lessons open without an account. Code.org AI
+                                     Foundations: "100% free", grades 9-12, semester or school year. Day of AI curriculum:
+                                     "free, ready-to-teach", project course for grades 7-12. Alphabetical by title. -->
+                                <ul class="resource-grid">
+                                    <li class="resource-card">
+                                        <h4><a href="https://academy.claude.com/courses/ai-fluency-for-students" target="_blank" rel="noopener noreferrer">AI Fluency for Students</a></h4>
+                                        <p class="resource-source">Anthropic &middot; Free</p>
+                                        <p>Five lessons on using AI for schoolwork and career planning.</p>
+                                    </li>
+                                    <li class="resource-card">
+                                        <h4><a href="https://code.org/en-US/curriculum/artificial-intelligence-foundations" target="_blank" rel="noopener noreferrer">AI Foundations</a></h4>
+                                        <p class="resource-source">Code.org &middot; Free</p>
+                                        <p>A high school course, grades 9&ndash;12, on how AI works. Runs for a semester or a full year.</p>
+                                    </li>
+                                    <li class="resource-card">
+                                        <h4><a href="https://dayofai.org/curriculum-resources" target="_blank" rel="noopener noreferrer">Day of AI Curriculum</a></h4>
+                                        <p class="resource-source">Day of AI &middot; Free</p>
+                                        <p>Ready-to-teach AI literacy lessons, including a project course for grades 7&ndash;12.</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        </div>
+                        <a class="next-link" href="#check-and-protect">Next: Check and protect<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    </section>
+
+                    <section class="page-section">
+                        <div class="section-header" id="check-and-protect">
+                            <h2>Check and <b>protect</b></h2>
+                            <p>Where to confirm what AI tells you, and where to read up on student privacy.</p>
+                        </div>
+    
+                        <div class="card-stack">
+                        <div class="metrics-section" id="check-answers">
+                            <div class="metrics-section-header">
+                                <h3>Where to check <b>AI&#39;s answers</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="check-answers-content">
+                                <!-- studentaid.gov, bls.gov/ooh, teachai.org/toolkit, and studentprivacy.ed.gov opened
+                                     November 2026. CareerOneStop left out: its site showed a bot check. -->
+                                <div class="callout callout-tip">
+                                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+                                    <div class="callout-body">
+                                        <p>Treat any date, dollar amount, or deadline from AI as a draft until you find it
+                                            on the official site.</p>
+                                    </div>
+                                </div>
+                                <ul class="resource-grid">
+                                    <li class="resource-card">
+                                        <h4><a href="https://studentaid.gov/" target="_blank" rel="noopener noreferrer">Federal Student Aid</a></h4>
+                                        <p class="resource-source">U.S. Department of Education &middot; Free</p>
+                                        <p>The official source for the FAFSA, deadlines, and federal aid amounts.</p>
+                                    </li>
+                                    <li class="resource-card">
+                                        <h4><a href="https://www.bls.gov/ooh/" target="_blank" rel="noopener noreferrer">Occupational Outlook Handbook</a></h4>
+                                        <p class="resource-source">U.S. Bureau of Labor Statistics &middot; Free</p>
+                                        <p>Pay, job outlook, and required education for hundreds of careers.</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+    
+                        <div class="metrics-section" id="privacy-guidance">
+                            <div class="metrics-section-header">
+                                <h3>Privacy and <b>school AI guidance</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="privacy-guidance-content">
+                                <ul class="resource-grid">
+                                    <li class="resource-card">
+                                        <h4><a href="https://www.teachai.org/toolkit" target="_blank" rel="noopener noreferrer">AI Guidance for Schools Toolkit</a></h4>
+                                        <p class="resource-source">TeachAI &middot; Free</p>
+                                        <p>A toolkit for school leaders and teachers writing AI guidance.</p>
+                                    </li>
+                                    <li class="resource-card">
+                                        <h4><a href="https://studentprivacy.ed.gov/" target="_blank" rel="noopener noreferrer">Protecting Student Privacy</a></h4>
+                                        <p class="resource-source">U.S. Department of Education &middot; Free</p>
+                                        <p>FERPA guidance, training, and webinars for school staff.</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        </div>
+                        <a class="next-link" href="prompts.html">Next: Try a prompt<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    </section>
                 </div>
             </div>
         </section>
     </main>
-
-    <script src="../js/collapsible.js"></script>
-    <script src="../js/toc.js"></script>
     <footer class="dashboard-footer">
       <div class="footer-content">
         <span>Questions or feedback?</span>

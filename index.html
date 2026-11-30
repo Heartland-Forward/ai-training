@@ -28,19 +28,17 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="images/branding/hf-logo.svg" type="image/svg+xml">
     <script src="js/header.js"></script>
-    <script src="js/motion.js"></script>
 </head>
 <body>
     <main>
         <section class="home-hero">
-            <div class="home-hero-glow" aria-hidden="true"></div>
             <div class="home-hero-inner">
                 <div class="home-hero-text">
-                    <span class="hero-kicker">AI training for rootEd advisors</span>
-                    <h1>Best practices for <span class="hero-accent">using AI</span></h1>
-                    <p>Learn how AI works, get a free account, and use it on the work already on your plate.</p>
+                    <h1>Use AI on the advising work already on your plate</h1>
+                    <p>A short guide for rootEd advisors: how these tools work, which ones are free for school staff, and prompts you can copy today.</p>
                     <div class="hero-actions">
-                        <a class="btn btn-hero" href="pages/prompts.html">Try a prompt<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                        <a class="btn btn-hero" href="pages/how-ai-works.html">Start with the basics<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                        <a class="hero-skip" href="pages/prompts.html">Or go straight to the prompts</a>
                     </div>
                 </div>
                 <div class="chat-demo" role="img" aria-label="Example: an advisor asks an AI tool to turn rough notes into a message for families, and it writes a short, clear note.">
@@ -58,25 +56,24 @@
         <section class="home-start" aria-labelledby="home-start-heading">
             <div class="home-start-inner">
                 <h2 class="home-start-heading" id="home-start-heading">Get going in three steps</h2>
-            <ol class="start-path">
-                    <li class="start-step is-first" style="--i: 1">
+                <ol class="start-path">
+                    <li class="start-step is-first">
                         <a href="pages/how-ai-works.html">
-                            <span class="start-pin"><span class="start-pin-dot" aria-hidden="true"></span>Start here</span>
                             <span class="start-node" aria-hidden="true">1</span>
                             <h3 class="start-title"><span class="visually-hidden">Step 1: </span>Learn how it works</h3>
                             <p>What happens when you type to an AI, why it gets things wrong, and the features worth knowing.</p>
                             <span class="link-arrow">Understanding AI<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
                         </a>
                     </li>
-                    <li class="start-step" style="--i: 2">
+                    <li class="start-step">
                         <a href="pages/resources.html">
                             <span class="start-node" aria-hidden="true">2</span>
                             <h3 class="start-title"><span class="visually-hidden">Step 2: </span>Get a free tool</h3>
-                            <p>See which AI tools are free for school staff and how to sign up.</p>
+                            <p>Claude and ChatGPT are free for school staff through 2028. Here's how to sign up.</p>
                             <span class="link-arrow">Resources<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
                         </a>
                     </li>
-                    <li class="start-step" style="--i: 3">
+                    <li class="start-step">
                         <a href="pages/prompts.html">
                             <span class="start-node" aria-hidden="true">3</span>
                             <h3 class="start-title"><span class="visually-hidden">Step 3: </span>Try it on real work</h3>
@@ -84,10 +81,11 @@
                             <span class="link-arrow">Prompts<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
                         </a>
                     </li>
-            </ol>
+                </ol>
             </div>
         </section>
     </main>
+    <script src="js/chat-demo.js"></script>
 <footer class="dashboard-footer">
       <div class="footer-content">
         <span>Questions or feedback?</span>

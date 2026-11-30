@@ -64,13 +64,15 @@ document.addEventListener('DOMContentLoaded', function () {
                 button.innerHTML = ICON_CHECK + '<span>Copied</span>';
                 live.textContent = 'Copied the ' + name + '.';
             } else {
+                button.classList.add('is-failed');
+                button.innerHTML = '<span>Didn\'t copy. Select the text.</span>';
                 live.textContent = 'Copy did not work. Select the text and copy it yourself.';
             }
             timer = setTimeout(function () {
-                button.classList.remove('is-copied');
+                button.classList.remove('is-copied', 'is-failed');
                 button.innerHTML = ICON_COPY + '<span>Copy</span>';
                 live.textContent = '';
-            }, 2000);
+            }, ok ? 2000 : 5000);
         });
     });
 });

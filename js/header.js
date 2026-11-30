@@ -41,6 +41,17 @@ async function fetchHeader(basePath) {
     }
 }
 
+// "Skip to content", first in the tab order and shown only when focused
+function addSkipLink() {
+    const main = document.querySelector('main');
+    if (!main) return;
+    if (!main.id) {
+        main.id = 'main-content';
+    }
+    main.setAttribute('tabindex', '-1');
+    document.body.insertAdjacentHTML('afterbegin', '<a class="skip-link" href="#' + main.id + '">Skip to content</a>');
+}
+
 async function loadHeader() {
     try {
         const scriptUrl = new URL(headerScript?.src || document.querySelector('script[src*="header.js"]').src);
@@ -52,11 +63,13 @@ async function loadHeader() {
         html = html.replace(/src="\//g, 'src="' + basePath + '/');
 
         document.body.insertAdjacentHTML('afterbegin', html);
+        addSkipLink();
 
         const currentPage = window.location.pathname.split('/').pop() || 'index.html';
         const activeLink = document.querySelector(`.hf-nav-link[data-page="${currentPage}"]`);
         if (activeLink) {
             activeLink.classList.add('hf-nav-link-active');
+            activeLink.setAttribute('aria-current', 'page');
         }
 
         initMobileMenu();

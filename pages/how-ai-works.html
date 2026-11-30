@@ -30,7 +30,6 @@
     <link rel="stylesheet" href="../css/style.css">
     <link rel="icon" href="../images/branding/hf-logo.svg" type="image/svg+xml">
     <script src="../js/header.js"></script>
-    <script src="../js/motion.js"></script>
 </head>
 
 <body>
@@ -38,425 +37,449 @@
         <header class="page-masthead">
             <div class="page-masthead-inner">
                 <div class="page-masthead-text">
-                    <span class="masthead-eyebrow">How it works</span>
                     <h1>Understanding AI</h1>
                     <p>What AI is, how chatbots work, and how to get good results from them.</p>
+                    <nav class="page-jump" aria-label="On this page">
+                        <ul>
+                        <li><a href="#big-picture">The big picture</a></li>
+                        <li><a href="#how-chatbots-work">How chatbots work</a></li>
+                        <li><a href="#what-they-can-do">What they can do</a></li>
+                        <li><a href="#features">Features that save time</a></li>
+                        <li><a href="#using-it-well">Using it well</a></li>
+                        </ul>
+                    </nav>
                     <p class="masthead-updated">Updated November 2026</p>
                 </div>
-                <span class="masthead-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
             </div>
         </header>
 
         <section class="summary-section">
-            <div class="page-with-toc">
-                <nav class="toc" data-toc="#understanding-content" aria-label="On this page"></nav>
+            <div class="page-body">
                 <div class="container" id="understanding-content">
-
-                    <div class="section-header toc-group" id="big-picture" data-toc-label="The big picture">
-                        <h2>The <b>big picture</b></h2>
-                        <p>The basics, for anyone new to AI.</p>
-                    </div>
-                    <div class="card-stack">
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="what-is-ai-content">
-                            <h3>What <b>AI</b> is<span class="card-hint">Software that learns from examples</span></h3>
-                            <span class="section-toggle-icon"></span>
-                        </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="what-is-ai-content">
-                            <p class="card-summary">AI is software that learns patterns from lots of examples, then uses them to make a guess about something new.</p>
-                            <p>Most software follows rules a person wrote out step by step. AI works out its own rules from
-                                data. Show it thousands of emails marked "spam" and it learns what spam looks like. Show it
-                                years of traffic and it learns when the highway backs up.</p>
-                            <h4>What it does</h4>
-                            <ul>
-                                <li><strong>Recognizes</strong> faces, voices, handwriting, and objects in photos.</li>
-                                <li><strong>Predicts</strong> tomorrow's weather, a late bus, or which students may need a check-in.</li>
-                                <li><strong>Recommends</strong> the next video, song, or product.</li>
-                                <li><strong>Creates</strong> text, images, and audio. This is generative AI, covered next.</li>
-                            </ul>
-                            <p>All four are guesses based on patterns. They're often right and sometimes wrong, so a person
-                                still makes the call when it matters.</p>
-                        </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="ai-vs-generative-content">
-                            <h3>AI vs. <b>generative AI</b><span class="card-hint">Sorting and predicting vs. making something new</span></h3>
-                            <span class="section-toggle-icon"></span>
-                        </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="ai-vs-generative-content">
-                            <p class="card-summary">Generative AI is the kind of AI that makes new things, like a paragraph, a picture, or a song.</p>
-                            <table>
-                                <thead>
-                                    <tr>
-                                        <th></th>
-                                        <th>Traditional AI</th>
-                                        <th>Generative AI</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td data-label=""><strong>What it does</strong></td>
-                                        <td data-label="Traditional AI">Sorts, predicts, and recommends</td>
-                                        <td data-label="Generative AI">Writes, draws, and talks</td>
-                                    </tr>
-                                    <tr>
-                                        <td data-label=""><strong>What you get</strong></td>
-                                        <td data-label="Traditional AI">A label, a score, or a pick</td>
-                                        <td data-label="Generative AI">A first draft</td>
-                                    </tr>
-                                    <tr>
-                                        <td data-label=""><strong>Examples</strong></td>
-                                        <td data-label="Traditional AI">Spam filters, fraud alerts, streaming picks</td>
-                                        <td data-label="Generative AI">ChatGPT, Claude, Gemini, image makers</td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                            <p>Chatbots like ChatGPT, Claude, and Gemini run on <strong>large language models</strong>
-                                (LLMs). An LLM is generative AI trained on a huge amount of text. Most of this page is
-                                about these chatbots, since they're the tools you'll use at work.</p>
-                        </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="everyday-ai-content">
-                            <h3>Where you <b>already see AI</b><span class="card-hint">On your phone, at school, and in the jobs students want</span></h3>
-                            <span class="section-toggle-icon"></span>
-                        </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="everyday-ai-content">
-                            <p class="card-summary">You use AI every day, even if you don't call it that.</p>
-                            <ul>
-                                <li><strong>On your phone:</strong> face unlock, autocorrect, voice assistants, and photo
-                                    search ("show me pictures of my dog").</li>
-                                <li><strong>At home:</strong> streaming and shopping picks, spam filters, and map apps that
-                                    route you around traffic.</li>
-                                <li><strong>At school:</strong> live captions in video calls, grammar suggestions, and the
-                                    feeds your students scroll every night.</li>
-                                <li><strong>At work in the jobs students want:</strong> hospitals use it to read scans,
-                                    banks to flag fraud, farms to watch crops, and factories to catch defects.</li>
-                            </ul>
-                        </div>
-                    </div>
+                    <div class="rule-callout">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                        <p><strong>One hard rule</strong>Read everything before it goes to a student, a family, or an employer. AI can write the first draft. You write the last one.</p>
                     </div>
 
-                    <div class="section-header toc-group" id="how-chatbots-work" data-toc-label="How chatbots work">
-                        <h2>How <b>chatbots work</b></h2>
-                        <p>What happens when you type to ChatGPT, Claude, or Gemini.</p>
-                    </div>
-                    <div class="card-stack">
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="mental-model-content">
-                            <h3>The <b>"zip file"</b> of the internet<span class="card-hint">A compressed snapshot of a lot of text</span></h3>
-                            <span class="section-toggle-icon"></span>
+                    <section class="page-section">
+                        <div class="section-header" id="big-picture">
+                            <h2>The <b>big picture</b></h2>
+                            <p>The basics, for anyone new to AI.</p>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="mental-model-content">
-                            <p class="card-summary">A chatbot is a compressed snapshot of a huge amount of text, trained to answer like a helpful assistant.</p>
-                            <img src="../images/how-ai-works/ai-overview.png" alt="Diagram showing internet content compressed into a zip file, then turned into a neural network brain" style="max-width: 460px;">
-                            <p>During <strong>pre-training</strong>, the model reads a vast amount of the internet and
-                                squeezes the patterns into its network. During <strong>post-training</strong>, people rate
-                                its answers so it learns to act like an assistant. When you ask it something, it draws on
-                                that snapshot.</p>
+                        <div class="card-stack">
+                        <div class="metrics-section" id="what-is-ai">
+                            <div class="metrics-section-header">
+                                <h3>What <b>AI</b> is</h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="what-is-ai-content">
+                                <p class="card-summary">AI is software that learns patterns from lots of examples, then uses them to make a guess about something new.</p>
+                                <p>Most software follows rules a person wrote out step by step. AI works out its own rules from
+                                    data. Show it thousands of emails marked "spam" and it learns what spam looks like. Show it
+                                    years of traffic and it learns when the highway backs up.</p>
+                                <h4>What it does</h4>
+                                <ul>
+                                    <li><strong>Recognizes</strong> faces, voices, handwriting, and objects in photos.</li>
+                                    <li><strong>Predicts</strong> tomorrow's weather, a late bus, or which students may need a check-in.</li>
+                                    <li><strong>Recommends</strong> the next video, song, or product.</li>
+                                    <li><strong>Creates</strong> text, images, and audio. This is generative AI, covered next.</li>
+                                </ul>
+                                <p>All four are guesses based on patterns. They're often right and sometimes wrong, so a person
+                                    still makes the call when it matters.</p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="prompts-content">
-                            <h3><b>Prompts</b><span class="card-hint">What you type or say to the AI</span></h3>
-                            <span class="section-toggle-icon"></span>
+                        <div class="metrics-section" id="ai-vs-generative">
+                            <div class="metrics-section-header">
+                                <h3>AI vs. <b>generative AI</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="ai-vs-generative-content">
+                                <p class="card-summary">Generative AI is the kind of AI that makes new things, like a paragraph, a picture, or a song.</p>
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th></th>
+                                            <th>Traditional AI</th>
+                                            <th>Generative AI</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td data-label=""><strong>What it does</strong></td>
+                                            <td data-label="Traditional AI">Sorts, predicts, and recommends</td>
+                                            <td data-label="Generative AI">Writes, draws, and talks</td>
+                                        </tr>
+                                        <tr>
+                                            <td data-label=""><strong>What you get</strong></td>
+                                            <td data-label="Traditional AI">A label, a score, or a pick</td>
+                                            <td data-label="Generative AI">A first draft</td>
+                                        </tr>
+                                        <tr>
+                                            <td data-label=""><strong>Examples</strong></td>
+                                            <td data-label="Traditional AI">Spam filters, fraud alerts, streaming picks</td>
+                                            <td data-label="Generative AI">ChatGPT, Claude, Gemini, image makers</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <p>Chatbots like ChatGPT, Claude, and Gemini run on <strong>large language models</strong>
+                                    (LLMs). An LLM is generative AI trained on a huge amount of text. Most of this page is
+                                    about these chatbots, since they're the tools you'll use at work.</p>
+                            </div>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="prompts-content">
-                            <p class="card-summary">A prompt is what you type or say to the AI: a question, a request, or a task.</p>
-                            <img src="../images/how-ai-works/prompting.png" alt="Diagram of a person sending a prompt to an AI chatbot" style="max-width: 360px;">
-                            <p>Vague prompts get vague answers. Say who it's for, what you need, and how long it should be,
-                                and the answer gets much better. You can also attach files, photos, or links.</p>
-                            <p>Treat it like a conversation with a new coworker. If the first answer misses, tell it what
-                                to change.</p>
-                            <p class="try-it"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg><span><strong>Try it:</strong> See <a href="prompts.html">ready-to-use prompts</a> for advising work.</span></p>
+                        <div class="metrics-section" id="everyday-ai">
+                            <div class="metrics-section-header">
+                                <h3>Where you <b>already see AI</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="everyday-ai-content">
+                                <p class="card-summary">You use AI every day, even if you don't call it that.</p>
+                                <ul>
+                                    <li><strong>On your phone:</strong> face unlock, autocorrect, voice assistants, and photo
+                                        search ("show me pictures of my dog").</li>
+                                    <li><strong>At home:</strong> streaming and shopping picks, spam filters, and map apps that
+                                        route you around traffic.</li>
+                                    <li><strong>At school:</strong> live captions in video calls, grammar suggestions, and the
+                                        feeds your students scroll every night.</li>
+                                    <li><strong>At work in the jobs students want:</strong> hospitals use it to read scans,
+                                        banks to flag fraud, farms to watch crops, and factories to catch defects.</li>
+                                </ul>
+                            </div>
                         </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="tokens-content">
-                            <h3><b>Tokens</b><span class="card-hint">How AI reads text</span></h3>
-                            <span class="section-toggle-icon"></span>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="tokens-content">
-                            <p class="card-summary">AI reads text in small chunks called tokens: pieces of words, whole words, or punctuation.</p>
-                            <figure class="token-flow">
-                                <div class="tf-steps" aria-hidden="true">
-                                    <div class="tf-step">
-                                        <span class="tf-label">Your text</span>
-                                        <div class="tf-box tf-text">Tokenizing text is a very interesting process.</div>
+                        <a class="next-link" href="#how-chatbots-work">Next: How chatbots work<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    </section>
+
+                    <section class="page-section">
+                        <div class="section-header" id="how-chatbots-work">
+                            <h2>How <b>chatbots work</b></h2>
+                            <p>What happens when you type to ChatGPT, Claude, or Gemini.</p>
+                        </div>
+                        <div class="card-stack">
+                        <div class="metrics-section" id="mental-model">
+                            <div class="metrics-section-header">
+                                <h3>The <b>"zip file"</b> of the internet</h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="mental-model-content">
+                                <p class="card-summary">A chatbot is a compressed snapshot of a huge amount of text, trained to answer like a helpful assistant.</p>
+                                <p>During <strong>pre-training</strong>, the model reads a vast amount of the internet and
+                                    squeezes the patterns into its network. During <strong>post-training</strong>, people rate
+                                    its answers so it learns to act like an assistant. When you ask it something, it draws on
+                                    that snapshot.</p>
+                            </div>
+                        </div>
+                        <div class="metrics-section" id="prompts">
+                            <div class="metrics-section-header">
+                                <h3><b>Prompts</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="prompts-content">
+                                <p class="card-summary">A prompt is what you type or say to the AI: a question, a request, or a task.</p>
+                                <p>Vague prompts get vague answers. Say who it's for, what you need, and how long it should be,
+                                    and the answer gets much better. You can also attach files, photos, or links.</p>
+                                <div class="prompt-compare">
+                                    <div>
+                                        <h4>Vague</h4>
+                                        <p class="prompt-text">Write something about FAFSA night.</p>
+                                        <p class="prompt-compare-result">You get a generic flyer that could be from any school.</p>
                                     </div>
-                                    <span class="tf-arrow"></span>
-                                    <div class="tf-step">
-                                        <span class="tf-label">Tokens</span>
-                                        <div class="tf-box tf-chips"><span>Token</span><span>izing</span><span>text</span><span>is</span><span>a</span><span>very</span><span>interesting</span><span>process</span><span>.</span></div>
-                                    </div>
-                                    <span class="tf-arrow"></span>
-                                    <div class="tf-step">
-                                        <span class="tf-label">Numbers the AI reads</span>
-                                        <div class="tf-box tf-nums"><span>3404</span><span>4954</span><span>1495</span><span>374</span><span>264</span><span>1633</span><span>7185</span><span>1920</span><span>13</span></div>
+                                    <div>
+                                        <h4>Specific</h4>
+                                        <p class="prompt-text">Write a text message to parents about FAFSA night: Thursday 6pm, school library, bring last year's tax forms. Under 50 words, plain words, many read English as a second language.</p>
+                                        <p class="prompt-compare-result">You get something you can send today.</p>
                                     </div>
                                 </div>
-                                <figcaption>The sentence "Tokenizing text is a very interesting process." becomes nine
-                                    tokens, and each token becomes a number. Every AI tool splits text a little
-                                    differently.</figcaption>
-                            </figure>
-                            <p>A typical sentence is 10 to 20 tokens. Tokens matter because every AI has a limit on how many
-                                it can hold at once, which leads to the context window.</p>
-                            <p class="try-it"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg><span><strong>Try it:</strong> Paste a sentence into <a href="https://tiktokenizer.vercel.app" target="_blank" rel="noopener noreferrer">Tiktokenizer</a> and watch it split.</span></p>
+                                <p>Treat it like a conversation with a new coworker. If the first answer misses, tell it what
+                                    to change.</p>
+                                <p class="try-it"><span><strong>Try it:</strong> See <a href="prompts.html">ready-to-use prompts</a> for advising work.</span></p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="context-window-content">
-                            <h3>The <b>context window</b><span class="card-hint">The AI&#39;s memory for one chat</span></h3>
-                            <span class="section-toggle-icon"></span>
+                        <div class="metrics-section" id="tokens">
+                            <div class="metrics-section-header">
+                                <h3><b>Tokens</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="tokens-content">
+                                <p class="card-summary">AI reads text in small chunks called tokens: pieces of words, whole words, or punctuation.</p>
+                                <figure class="token-flow">
+                                    <div class="tf-steps" aria-hidden="true">
+                                        <div class="tf-step">
+                                            <span class="tf-label">Your text</span>
+                                            <div class="tf-box tf-text">Tokenizing text is a very interesting process.</div>
+                                        </div>
+                                        <span class="tf-arrow"></span>
+                                        <div class="tf-step">
+                                            <span class="tf-label">Tokens</span>
+                                            <div class="tf-box tf-chips"><span>Token</span><span>izing</span><span>text</span><span>is</span><span>a</span><span>very</span><span>interesting</span><span>process</span><span>.</span></div>
+                                        </div>
+                                        <span class="tf-arrow"></span>
+                                        <div class="tf-step">
+                                            <span class="tf-label">Numbers the AI reads</span>
+                                            <div class="tf-box tf-nums"><span>3404</span><span>4954</span><span>1495</span><span>374</span><span>264</span><span>1633</span><span>7185</span><span>1920</span><span>13</span></div>
+                                        </div>
+                                    </div>
+                                    <figcaption>The sentence "Tokenizing text is a very interesting process." becomes nine
+                                        tokens, and each token becomes a number. Every AI tool splits text a little
+                                        differently.</figcaption>
+                                </figure>
+                                <p>A typical sentence is 10 to 20 tokens. Tokens matter because every AI has a limit on how many
+                                    it can hold at once, which leads to the context window.</p>
+                                <p class="try-it"><span><strong>Try it:</strong> Paste a sentence into <a href="https://tiktokenizer.vercel.app" target="_blank" rel="noopener noreferrer">Tiktokenizer</a> and watch it split.</span></p>
+                            </div>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="context-window-content">
-                            <p class="card-summary">The context window is everything the AI can see in your current chat: your messages, its replies, and any files.</p>
-                            <img src="../images/how-ai-works/context-window.svg" alt="Diagram of a context window filling up with a conversation" style="max-width: 640px;">
-                            <ul>
-                                <li>The AI remembers what's in the current chat.</li>
-                                <li>A new chat starts with a clean slate.</li>
-                                <li>Very long chats can push early details out, and answers get worse.</li>
-                            </ul>
+                        <div class="metrics-section" id="context-window">
+                            <div class="metrics-section-header">
+                                <h3>The <b>context window</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="context-window-content">
+                                <p class="card-summary">The context window is everything the AI can see in your current chat: your messages, its replies, and any files.</p>
+                                <figure class="context-diagram">
+                                    <div class="cw-limit-label" aria-hidden="true">Context window limit<br>(about 200K tokens)</div>
+                                    <div class="cw-rows" aria-hidden="true">
+                                        <div class="cw-row"><span class="cw-turn">Turn 1</span><div class="cw-track"><span class="cw-you" style="--w: 8%">You</span><span class="cw-ai" style="--w: 14%">AI</span></div></div>
+                                        <div class="cw-row"><span class="cw-turn">Turn 2</span><div class="cw-track"><span class="cw-you" style="--w: 8%">You</span><span class="cw-ai" style="--w: 14%">AI</span><span class="cw-you" style="--w: 10%">You</span><span class="cw-ai" style="--w: 22%">AI</span></div></div>
+                                        <div class="cw-row"><span class="cw-turn">Turn 3</span><div class="cw-track"><span class="cw-you" style="--w: 8%">You</span><span class="cw-ai" style="--w: 14%">AI</span><span class="cw-you" style="--w: 10%">You</span><span class="cw-ai" style="--w: 22%">AI</span><span class="cw-you" style="--w: 9%">You</span><span class="cw-ai" style="--w: 17%">AI</span><span class="cw-cut" style="--w: 12%">Cut off</span></div></div>
+                                    </div>
+                                    <ul class="cw-key" aria-hidden="true"><li><i class="cw-you"></i>Your messages</li><li><i class="cw-ai"></i>AI replies</li><li><i class="cw-cut"></i>Cut off past the limit</li></ul>
+                                    <figcaption>Each turn, the AI rereads the whole chat: every message and every reply. Once the chat passes the limit, something has to drop off.</figcaption>
+                                </figure>
+                                <ul>
+                                    <li>The AI remembers what's in the current chat.</li>
+                                    <li>A new chat starts with a clean slate.</li>
+                                    <li>Very long chats can push early details out, and answers get worse.</li>
+                                </ul>
+                            </div>
                         </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="why-wrong-content">
-                            <h3>Why AI <b>gets things wrong</b><span class="card-hint">It predicts words; it doesn&#39;t look facts up</span></h3>
-                            <span class="section-toggle-icon"></span>
+                        <div class="metrics-section" id="why-wrong">
+                            <div class="metrics-section-header">
+                                <h3>Why AI <b>gets things wrong</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="why-wrong-content">
+                                <p class="card-summary">AI predicts the most likely next words. It doesn&#39;t look facts up, so it can sound sure and still be wrong.</p>
+                                <figure class="predict">
+                                    <p class="predict-input">"The dog sat on the <span>...</span>"</p>
+                                    <ol class="predict-list" aria-label="Next-word guesses, most likely first">
+                                        <li class="predict-row is-top"><span class="predict-word">couch</span><span class="predict-bar" aria-hidden="true"><i style="width: 61%"></i></span><span class="predict-pct">61%</span></li>
+                                        <li class="predict-row"><span class="predict-word">floor</span><span class="predict-bar" aria-hidden="true"><i style="width: 21%"></i></span><span class="predict-pct">21%</span></li>
+                                        <li class="predict-row"><span class="predict-word">stairs</span><span class="predict-bar" aria-hidden="true"><i style="width: 10%"></i></span><span class="predict-pct">10%</span></li>
+                                        <li class="predict-row"><span class="predict-word">table</span><span class="predict-bar" aria-hidden="true"><i style="width: 2%"></i></span><span class="predict-pct">2%</span></li>
+                                    </ol>
+                                    <figcaption class="predict-note">The AI picks the most likely next word. "Most likely" isn't the same as "true", which is why it can sound sure and still be wrong.</figcaption>
+                                </figure>
+                                <p>Your phone's predictive text works the same way, at a much smaller scale. Three things trip
+                                    chatbots up:</p>
+                                <ul>
+                                    <li><strong>Made-up facts.</strong> People call these hallucinations: a confident answer with
+                                        a wrong date, name, or dollar amount.</li>
+                                    <li><strong>Old information.</strong> Each model learned from data up to a cutoff date, so it
+                                        may not know this year's deadlines or job openings.</li>
+                                    <li><strong>Local details.</strong> It knows common facts and often misses your school's
+                                        policies or local employers.</li>
+                                </ul>
+                                <p>Check anything that matters against the original source before you share it. Web search,
+                                    below, helps with the last two.</p>
+                            </div>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="why-wrong-content">
-                            <p class="card-summary">AI predicts the most likely next words. It doesn&#39;t look facts up, so it can sound sure and still be wrong.</p>
-                            <img src="../images/how-ai-works/prediction.png" alt="Diagram of an AI predicting the next word by probability" style="max-width: 520px;">
-                            <p>Your phone's predictive text works the same way, at a much smaller scale. Three things trip
-                                chatbots up:</p>
-                            <ul>
-                                <li><strong>Made-up facts.</strong> People call these hallucinations: a confident answer with
-                                    a wrong date, name, or dollar amount.</li>
-                                <li><strong>Old information.</strong> Each model learned from data up to a cutoff date, so it
-                                    may not know this year's deadlines or job openings.</li>
-                                <li><strong>Local details.</strong> It knows common facts and often misses your school's
-                                    policies or local employers.</li>
-                            </ul>
-                            <p>Check anything that matters against the original source before you share it. Web search,
-                                below, helps with the last two.</p>
                         </div>
-                    </div>
-                    </div>
+                        <a class="next-link" href="#what-they-can-do">Next: What they can do<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    </section>
 
-                    <div class="section-header toc-group" id="what-they-can-do" data-toc-label="What they can do">
-                        <h2>What <b>they can do</b></h2>
-                        <p>Beyond typing a question and reading the answer.</p>
-                    </div>
-                    <div class="card-stack">
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="modalities-content">
-                            <h3>Voice, images, <b>and files</b><span class="card-hint">More ways to talk to it than typing</span></h3>
-                            <span class="section-toggle-icon"></span>
+                    <section class="page-section">
+                        <div class="section-header" id="what-they-can-do">
+                            <h2>What <b>they can do</b></h2>
+                            <p>Beyond typing a question and reading the answer.</p>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="modalities-content">
-                            <p class="card-summary">You can talk to a chatbot, show it a photo, or hand it a file. It all becomes tokens in the same chat.</p>
-                            <!-- ChatGPT Voice "Live", the free-plan limit, and the December 11, 2026
-                                 retirement of Advanced voice: help.openai.com "ChatGPT Voice" and "Retiring
-                                 Advanced and Standard voice in ChatGPT", checked November 2026. -->
-                            <ul>
-                                <li><strong>Voice:</strong> tap the microphone and speak. ChatGPT Voice's "Live" option
-                                    holds a real back-and-forth conversation, which works well for mock interviews.</li>
-                                <li><strong>Images:</strong> upload a screenshot, a flyer, or a photo of a handout and ask
-                                    about it.</li>
-                                <li><strong>Files:</strong> upload a document or spreadsheet and ask it to summarize, compare,
-                                    or pull out dates.</li>
-                            </ul>
+                        <div class="card-stack">
+                        <div class="metrics-section" id="modalities">
+                            <div class="metrics-section-header">
+                                <h3>Voice, images, <b>and files</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="modalities-content">
+                                <p class="card-summary">You can talk to a chatbot, show it a photo, or hand it a file. It all becomes tokens in the same chat.</p>
+                                <!-- ChatGPT Voice "Live", the free-plan limit, and the December 11, 2026
+                                     retirement of Advanced voice: help.openai.com "ChatGPT Voice" and "Retiring
+                                     Advanced and Standard voice in ChatGPT", checked November 2026. -->
+                                <ul>
+                                    <li><strong>Voice:</strong> tap the microphone and speak. ChatGPT Voice's "Live" option
+                                        holds a real back-and-forth conversation, which works well for mock interviews.</li>
+                                    <li><strong>Images:</strong> upload a screenshot, a flyer, or a photo of a handout and ask
+                                        about it.</li>
+                                    <li><strong>Files:</strong> upload a document or spreadsheet and ask it to summarize, compare,
+                                        or pull out dates.</li>
+                                </ul>
+                            </div>
                         </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="thinking-content">
-                            <h3><b>Thinking</b> mode<span class="card-hint">Slower answers for harder problems</span></h3>
-                            <span class="section-toggle-icon"></span>
+                        <div class="metrics-section" id="thinking">
+                            <div class="metrics-section-header">
+                                <h3><b>Thinking</b> mode</h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="thinking-content">
+                                <p class="card-summary">Thinking mode (some tools call it reasoning) makes the AI work through a problem step by step before it answers.</p>
+                                <p>Turn it on for planning, comparing options, or anything with numbers. Skip it for quick
+                                    questions and brainstorming, where speed matters more. It takes longer and uses more of your
+                                    limit.</p>
+                            </div>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="thinking-content">
-                            <p class="card-summary">Thinking mode (some tools call it reasoning) makes the AI work through a problem step by step before it answers.</p>
-                            <p>Turn it on for planning, comparing options, or anything with numbers. Skip it for quick
-                                questions and brainstorming, where speed matters more. It takes longer and uses more of your
-                                limit.</p>
+                        <div class="metrics-section" id="tools">
+                            <div class="metrics-section-header">
+                                <h3><b>Web search</b> and tools</h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="tools-content">
+                                <p class="card-summary">Modern chatbots can search the web and run code, which fixes some of what they get wrong on their own.</p>
+                                <ul>
+                                    <li><strong>Web search</strong> pulls in current pages, so the AI can answer about this
+                                        year's deadlines and cite where it found them. Some sites block AI, so it can still
+                                        miss things.</li>
+                                    <li><strong>Code</strong> lets the AI do real math, analyze a spreadsheet, or make a chart
+                                        instead of guessing at numbers.</li>
+                                </ul>
+                                <p class="try-it"><span><strong>Try it:</strong> Ask for sources, then click a couple to check them.</span></p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="tools-content">
-                            <h3><b>Web search</b> and tools<span class="card-hint">Current information, and math it can trust</span></h3>
-                            <span class="section-toggle-icon"></span>
+                        <div class="metrics-section" id="deep-research">
+                            <div class="metrics-section-header">
+                                <h3><b>Deep research</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="deep-research-content">
+                                <p class="card-summary">Deep research runs dozens of web searches, reads the results, and writes you a report with citations.</p>
+                                <p>It takes 5 to 30 minutes and uses more of your limit, so save it for
+                                    questions like "Which scholarships fit first-generation students going into nursing?"</p>
+                                <!-- Sources, checked November 2026: support.claude.com "Use research on Claude";
+                                     help.openai.com "Deep research in ChatGPT" and chatgpt.com/pricing ("Limited
+                                     deep research" on Free); support.google.com Gemini Deep Research help page;
+                                     perplexity.ai help center "What is Research mode?" and "What is Pro Search?". -->
+                            </div>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="tools-content">
-                            <p class="card-summary">Modern chatbots can search the web and run code, which fixes some of what they get wrong on their own.</p>
-                            <ul>
-                                <li><strong>Web search</strong> pulls in current pages, so the AI can answer about this
-                                    year's deadlines and cite where it found them. Some sites block AI, so it can still
-                                    miss things.</li>
-                                <li><strong>Code</strong> lets the AI do real math, analyze a spreadsheet, or make a chart
-                                    instead of guessing at numbers.</li>
-                            </ul>
-                            <p class="try-it"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg><span><strong>Try it:</strong> Ask for sources, then click a couple to check them.</span></p>
                         </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="deep-research-content">
-                            <h3><b>Deep research</b><span class="card-hint">A research assistant that works for minutes, not seconds</span></h3>
-                            <span class="section-toggle-icon"></span>
-                        </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="deep-research-content">
-                            <p class="card-summary">Deep research runs dozens of web searches, reads the results, and writes you a report with citations.</p>
-                            <p>It takes 5 to 30 minutes and uses more of your limit, so save it for
-                                questions like "Which scholarships fit first-generation students going into nursing?"</p>
-                            <!-- Sources, checked November 2026: support.claude.com "Use research on Claude";
-                                 help.openai.com "Deep research in ChatGPT" and chatgpt.com/pricing ("Limited
-                                 deep research" on Free); support.google.com Gemini Deep Research help page;
-                                 perplexity.ai help center "What is Research mode?" and "What is Pro Search?". -->
-                            <h4>Where to find it</h4>
-                            <ul>
-                                <li><strong>Claude:</strong> "Research." Click + below the message box. Paid plans, with web search on.</li>
-                                <li><strong>ChatGPT:</strong> "Deep research" in the + menu, or type /Deepresearch. Limited on the free plan.</li>
-                                <li><strong>Gemini:</strong> "Deep Research." Limited for everyone, higher on paid plans.</li>
-                                <li><strong>Perplexity:</strong> "Research." Limited on the free plan.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    </div>
+                        <a class="next-link" href="#features">Next: Features that save time<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    </section>
 
-                    <div class="section-header toc-group" id="features" data-toc-label="Features that save time">
-                        <h2>Features that <b>save time</b></h2>
-                        <p>Ways to stop starting from scratch every time.</p>
-                    </div>
-                    <div class="card-stack">
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="projects-content">
-                            <h3><b>Projects</b><span class="card-hint">Stop re-explaining yourself</span></h3>
-                            <span class="section-toggle-icon"></span>
+                    <section class="page-section">
+                        <div class="section-header" id="features">
+                            <h2>Features that <b>save time</b></h2>
+                            <p>Ways to stop starting from scratch every time.</p>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="projects-content">
-                            <p class="card-summary">A Project is a folder of files and standing instructions that every chat inside it already knows.</p>
-                            <p>Load it once with who you are, who you serve, and the files you keep re-pasting. Every new
-                                chat in that Project starts with all of it.</p>
-                            <ul>
-                                <li><strong>One per school year:</strong> deadlines, checklists, and last year's timeline.</li>
-                                <li><strong>One per employer partner:</strong> visit notes and what they offered.</li>
-                                <li><strong>One per newsletter or update:</strong> past issues and a short style note.</li>
-                            </ul>
-                            <!-- Sources, checked November 2026: support.claude.com "What are projects?";
-                                 help.openai.com "Projects in ChatGPT"; support.google.com "Organize your
-                                 projects with notebooks in Gemini Apps"; Google Workspace Updates, "Notebooks
-                                 in Gemini ... now for schools and organizations" (September 17, 2026) and
-                                 "NotebookLM now Gemini Notebook" (July 2026). -->
-                            <h4>Where to find it</h4>
-                            <ul>
-                                <li><strong>Claude:</strong> Projects, on every plan.</li>
-                                <li><strong>ChatGPT:</strong> Projects. Project instructions override your general ones.</li>
-                                <li><strong>Gemini:</strong> Notebooks, in the sidebar. They hold sources, instructions, and chats, and work on school Google accounts unless the school turns them off.</li>
-                            </ul>
+                        <div class="card-stack">
+                        <div class="metrics-section" id="projects">
+                            <div class="metrics-section-header">
+                                <h3><b>Projects</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="projects-content">
+                                <p class="card-summary">A Project is a folder of files and standing instructions that every chat inside it already knows.</p>
+                                <p>Load it once with who you are, who you serve, and the files you keep re-pasting. Every new
+                                    chat in that Project starts with all of it.</p>
+                                <ul>
+                                    <li><strong>One per school year:</strong> deadlines, checklists, and last year's timeline.</li>
+                                    <li><strong>One per employer partner:</strong> visit notes and what they offered.</li>
+                                    <li><strong>One per newsletter or update:</strong> past issues and a short style note.</li>
+                                </ul>
+                                <!-- Sources, checked November 2026: support.claude.com "What are projects?";
+                                     help.openai.com "Projects in ChatGPT"; support.google.com "Organize your
+                                     projects with notebooks in Gemini Apps"; Google Workspace Updates, "Notebooks
+                                     in Gemini ... now for schools and organizations" (September 17, 2026) and
+                                     "NotebookLM now Gemini Notebook" (July 2026). -->
+                            </div>
                         </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="artifacts-content">
-                            <h3><b>Artifacts</b><span class="card-hint">Documents and tools that open beside the chat</span></h3>
-                            <span class="section-toggle-icon"></span>
+                        <div class="metrics-section" id="artifacts">
+                            <div class="metrics-section-header">
+                                <h3><b>Artifacts</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="artifacts-content">
+                                <p class="card-summary">When the AI makes something substantial, like a tracker or a handout, it can open it in a panel beside the chat.</p>
+                                <p>Ask for a change and the document updates in place. A FAFSA deadline tracker or a parent
+                                    explainer takes a sentence and about a minute.</p>
+                                <p>It's a first draft. The dates and dollar amounts came from the AI, so check them before you
+                                    use it.</p>
+                                <!-- Sources, checked November 2026: support.claude.com "What are artifacts and how
+                                     do I use them?"; help.openai.com model release notes (May 28, 2026: canvas no
+                                     longer available in GPT-5.5) and "Working with writing blocks and code blocks in
+                                     ChatGPT"; support.google.com Gemini Canvas help page. -->
+                            </div>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="artifacts-content">
-                            <p class="card-summary">When the AI makes something substantial, like a tracker or a handout, it can open it in a panel beside the chat.</p>
-                            <p>Ask for a change and the document updates in place. A FAFSA deadline tracker or a parent
-                                explainer takes a sentence and about a minute.</p>
-                            <p>It's a first draft. The dates and dollar amounts came from the AI, so check them before you
-                                use it.</p>
-                            <!-- Sources, checked November 2026: support.claude.com "What are artifacts and how
-                                 do I use them?"; help.openai.com model release notes (May 28, 2026: canvas no
-                                 longer available in GPT-5.5) and "Working with writing blocks and code blocks in
-                                 ChatGPT"; support.google.com Gemini Canvas help page. -->
-                            <h4>Where to find it</h4>
-                            <ul>
-                                <li><strong>Claude:</strong> Artifacts. Opens on its own when it fits.</li>
-                                <li><strong>ChatGPT:</strong> Writing blocks and code blocks, inside the reply. They replaced Canvas.</li>
-                                <li><strong>Gemini:</strong> Canvas. Click Add files, then Canvas.</li>
-                            </ul>
+                        <div class="metrics-section" id="skills">
+                            <div class="metrics-section-header">
+                                <h3><b>Skills</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="skills-content">
+                                <p class="card-summary">A Skill is a saved set of instructions for one kind of task, which the AI uses whenever you ask for that task.</p>
+                                <p>If you've explained the same process twice, make it a Skill: your employer follow-up format,
+                                    your rules for writing to families, or what to pull before a planning meeting. You can ask the
+                                    AI to draft the Skill for you.</p>
+                                <!-- Sources, checked November 2026: support.claude.com "Use Skills in Claude";
+                                     help.openai.com "Skills in ChatGPT" and "Plugins in ChatGPT";
+                                     support.google.com "About the transition from Gems to skills". -->
+                            </div>
                         </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="skills-content">
-                            <h3><b>Skills</b><span class="card-hint">Teach it your process once</span></h3>
-                            <span class="section-toggle-icon"></span>
+                        <div class="metrics-section" id="connectors">
+                            <div class="metrics-section-header">
+                                <h3><b>Connectors</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="connectors-content">
+                                <p class="card-summary">A connector links the AI to an app you already use, like your email, calendar, or shared drive.</p>
+                                <p>Instead of pasting in an email thread, you can ask "What did the counselor team decide about
+                                    FAFSA night?" and the AI looks for itself.</p>
+                                <p><strong>Some connectors can act for you.</strong> Claude's Google connectors can
+                                    send email, change calendar events, and move files, and ask your approval first. ChatGPT's
+                                    apps can take actions too. Read every approval request before you click it.</p>
+                                <p><strong>Check with your school first.</strong> Connectors touch school email and files, which
+                                    can include student records. Ask whoever manages your school accounts before you connect
+                                    one. Also check that the tool connects to the apps your school uses: the Gemini app, for
+                                    example, has no Microsoft 365 connector.</p>
+                                <!-- Sources, checked November 2026: support.claude.com "Use Google Workspace
+                                     connectors" and "Set up the Microsoft 365 connector" ("Permissions are read-only
+                                     by default"); help.openai.com "Connected apps in ChatGPT" and "Admin controls,
+                                     security, and compliance for plugins and apps"; support.google.com Gemini
+                                     Connected Apps list. -->
+                            </div>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="skills-content">
-                            <p class="card-summary">A Skill is a saved set of instructions for one kind of task, which the AI uses whenever you ask for that task.</p>
-                            <p>If you've explained the same process twice, make it a Skill: your employer follow-up format,
-                                your rules for writing to families, or what to pull before a planning meeting. You can ask the
-                                AI to draft the Skill for you.</p>
-                            <!-- Sources, checked November 2026: support.claude.com "Use Skills in Claude";
-                                 help.openai.com "Skills in ChatGPT" and "Plugins in ChatGPT";
-                                 support.google.com "About the transition from Gems to skills". -->
-                            <h4>Where to find it</h4>
-                            <ul>
-                                <li><strong>Claude:</strong> Skills, on every plan. Used on their own when your request matches.</li>
-                                <li><strong>ChatGPT:</strong> Skills, under Plugins. Business, Enterprise, Healthcare, and Edu workspaces only.</li>
-                                <li><strong>Gemini:</strong> Gems for now, which you pick by hand. Google is switching Gems to skills, with school accounts in 2027.</li>
-                            </ul>
+                        <div class="metrics-section" id="where-to-find">
+                            <div class="metrics-section-header">
+                                <h3>Where to find each feature</h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="where-to-find-content">
+                                <!-- Same sources as the feature cards above, checked November 2026. -->
+                                <table>
+                                    <thead>
+                                        <tr><th>Feature</th><th>Claude</th><th>ChatGPT</th><th>Gemini</th></tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td data-label="Feature"><strong>Deep research</strong></td><td data-label="Claude">"Research." Click + below the message box. Paid plans, with web search on.</td><td data-label="ChatGPT">"Deep research" in the + menu, or type /Deepresearch. Limited on the free plan.</td><td data-label="Gemini">"Deep Research." Limited for everyone, higher on paid plans.</td></tr>
+                                        <tr><td data-label="Feature"><strong>Projects</strong></td><td data-label="Claude">Projects, on every plan.</td><td data-label="ChatGPT">Projects. Project instructions override your general ones.</td><td data-label="Gemini">Notebooks, in the sidebar. Work on school Google accounts unless the school turns them off.</td></tr>
+                                        <tr><td data-label="Feature"><strong>Artifacts</strong></td><td data-label="Claude">Artifacts. Opens on its own when it fits.</td><td data-label="ChatGPT">Writing blocks and code blocks, inside the reply. They replaced Canvas.</td><td data-label="Gemini">Canvas. Click Add files, then Canvas.</td></tr>
+                                        <tr><td data-label="Feature"><strong>Skills</strong></td><td data-label="Claude">Skills, on every plan.</td><td data-label="ChatGPT">Skills, under Plugins. Business, Enterprise, Healthcare, and Edu workspaces only.</td><td data-label="Gemini">Gems for now. Switching to skills, with school accounts in 2027.</td></tr>
+                                        <tr><td data-label="Feature"><strong>Connectors</strong></td><td data-label="Claude">Connectors. Microsoft 365 is read-only on school accounts unless an admin turns on more.</td><td data-label="ChatGPT">Connected apps, added through Plugins.</td><td data-label="Gemini">Connected Apps. No Microsoft 365 connector.</td></tr>
+                                    </tbody>
+                                </table>
+                                <p class="text-small text-muted">Perplexity also has deep research ("Research", limited on the free plan).</p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="connectors-content">
-                            <h3><b>Connectors</b><span class="card-hint">Let the AI read, and sometimes act in, your other apps</span></h3>
-                            <span class="section-toggle-icon"></span>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="connectors-content">
-                            <p class="card-summary">A connector links the AI to an app you already use, like your email, calendar, or shared drive.</p>
-                            <p>Instead of pasting in an email thread, you can ask "What did the counselor team decide about
-                                FAFSA night?" and the AI looks for itself.</p>
-                            <p><strong>Some connectors can act for you.</strong> Claude's Google connectors can
-                                send email, change calendar events, and move files, and ask your approval first. ChatGPT's
-                                apps can take actions too. Read every approval request before you click it.</p>
-                            <p><strong>Check with your school first.</strong> Connectors touch school email and files, which
-                                can include student records. Ask whoever manages your school accounts before you connect
-                                one. Also check that the tool connects to the apps your school uses: the Gemini app, for
-                                example, has no Microsoft 365 connector.</p>
-                            <!-- Sources, checked November 2026: support.claude.com "Use Google Workspace
-                                 connectors" and "Set up the Microsoft 365 connector" ("Permissions are read-only
-                                 by default"); help.openai.com "Connected apps in ChatGPT" and "Admin controls,
-                                 security, and compliance for plugins and apps"; support.google.com Gemini
-                                 Connected Apps list. -->
-                            <h4>Where to find it</h4>
-                            <ul>
-                                <li><strong>Claude:</strong> Connectors. Microsoft 365 is read-only on school accounts unless an admin turns on more.</li>
-                                <li><strong>ChatGPT:</strong> Connected apps, added through Plugins. Older guides call them Connectors.</li>
-                                <li><strong>Gemini:</strong> Connected Apps. No Microsoft 365 connector.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    </div>
+                        <a class="next-link" href="#using-it-well">Next: Using it well<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    </section>
 
-                    <div class="section-header toc-group" id="using-it-well" data-toc-label="Using it well">
-                        <h2>Using it <b>well</b></h2>
-                        <p>The habit that matters most.</p>
-                    </div>
-                    <div class="card-stack">
-                    <div class="metrics-section collapsed">
-                        <div class="metrics-section-header collapsible-header" data-target="agreement-trap-content">
-                            <h3>The <b>agreement trap</b><span class="card-hint">When AI just agrees with you</span></h3>
-                            <span class="section-toggle-icon"></span>
+                    <section class="page-section">
+                        <div class="section-header" id="using-it-well">
+                            <h2>Using it <b>well</b></h2>
+                            <p>The habit that matters most.</p>
                         </div>
-                        <div class="metrics-section-content collapsible-content prose-section" id="agreement-trap-content">
-                            <p class="card-summary">Chatbots lean toward agreeing with you. Bring a half-formed opinion and they tend to back it up.</p>
-                            <p>That's risky in advising. If you describe a student and the option you're leaning toward,
-                                the answer will often agree with you, and it feels like confirmation. A 2026 paper by Chandra
-                                and colleagues, <a href="https://arxiv.org/html/2602.19141v1" target="_blank" rel="noopener noreferrer"><em>Sycophantic Chatbots
-                                Cause Delusional Spiraling, Even in Ideal Bayesians</em></a>, found that knowing about this
-                                bias doesn't stop it. Habits do.</p>
-                            <ul>
-                                <li><strong>Bring an idea, then ask for the other side.</strong> "I'm leaning toward the
-                                    welding program for this student. Argue against it."</li>
-                                <li><strong>Ask what's wrong.</strong> "Tell me the weak spots in this plan."</li>
-                                <li><strong>Test fast agreement.</strong> Ask the opposite question in a new chat. If it agrees
-                                    with both, you've learned something about the answer.</li>
-                            </ul>
-                            <p><strong>One hard rule:</strong> read everything before it goes to a student, a family, or an
-                                employer. AI can write the first draft. You write the last one.</p>
+                        <div class="card-stack">
+                        <div class="metrics-section" id="agreement-trap">
+                            <div class="metrics-section-header">
+                                <h3>The <b>agreement trap</b></h3>
+                            </div>
+                            <div class="metrics-section-content prose-section" id="agreement-trap-content">
+                                <p class="card-summary">Chatbots lean toward agreeing with you. Bring a half-formed opinion and they tend to back it up.</p>
+                                <p>That's risky in advising. If you describe a student and the option you're leaning toward,
+                                    the answer will often agree with you, and it feels like confirmation. A 2026 paper by Chandra
+                                    and colleagues, <a href="https://arxiv.org/html/2602.19141v1" target="_blank" rel="noopener noreferrer"><em>Sycophantic Chatbots
+                                    Cause Delusional Spiraling, Even in Ideal Bayesians</em></a>, found that knowing about this
+                                    bias doesn't stop it. Habits do.</p>
+                                <ul>
+                                    <li><strong>Bring an idea, then ask for the other side.</strong> "I'm leaning toward the
+                                        welding program for this student. Argue against it."</li>
+                                    <li><strong>Ask what's wrong.</strong> "Tell me the weak spots in this plan."</li>
+                                    <li><strong>Test fast agreement.</strong> Ask the opposite question in a new chat. If it agrees
+                                        with both, you've learned something about the answer.</li>
+                                </ul>
+                            </div>
                         </div>
-                    </div>
-                    </div>
+                        </div>
+                        <a class="next-link" href="resources.html">Next: Get a free tool<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    </section>
                 </div>
             </div>
         </section>
@@ -476,8 +499,6 @@
         <a href="https://heartlandforward.org/terms-conditions/" target="_blank" rel="noopener">Terms &amp; Conditions</a>
       </div>
     </footer>
-    <script src="../js/collapsible.js"></script>
-    <script src="../js/toc.js"></script>
 </body>
 
 </html>
